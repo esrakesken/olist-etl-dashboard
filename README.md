@@ -228,6 +228,23 @@ Valores con el dataset completo, sin filtros del dashboard.
 4. **Aviso:** número de pedidos `delivered` sin fecha de entrega (hoy 8).
 
 
+## Conclusiones y recomendaciones
+
+Con todos los datos (2016–2018, sin filtros):
+
+| Lo que vemos | Qué recomendamos |
+|---|---|
+| **Las ventas están muy concentradas.** São Paulo genera el 37 % de la facturación y el Sudeste, el 65 %. | Priorizar stock y logística en el Sudeste, y probar campañas en otros estados para depender menos de una sola región. |
+| **Casi nadie repite.** Solo el 3 % de los clientes vuelve a comprar, y generan el 6 % de la facturación. | Es la mayor oportunidad: un programa de fidelización (por ejemplo, un cupón para la segunda compra) y seguir cada mes el % de clientes que repiten como KPI. |
+| **Se compra entre semana y de día.** Un día laborable recibe un 34 % más de pedidos que uno de fin de semana, y el 86 % de los pedidos llega de 9 a 23 h. | Lanzar las promociones y reforzar la atención al cliente de lunes a viernes, en ese horario. |
+| **Una de cada doce entregas llega tarde.** El 8,1 % de los pedidos entregados llega con retraso (7.826 de 96.470), y en agosto de 2018 subió al 10,4 %. | Vigilar el % con retraso cada mes (ya está en el dashboard) y estudiar en qué estados y categorías se concentra. |
+| **Las ventas están repartidas.** Los 10 mayores vendedores generan el 13 % de la facturación, y la categoría que más factura (salud y belleza), el 9 %. | No dependemos de pocos vendedores: el esfuerzo debe ir a la experiencia del cliente (entrega y recompra). |
+
+**Límites:** los datos son de 2016 a 2018 y no incluyen costes ni márgenes, así que hablamos de facturación, no de beneficio. Además, estas relaciones no prueban causas.
+
+**Siguiente paso:** cruzar el retraso con las reseñas (`order_reviews`) para medir cuánto afecta la entrega a la satisfacción y a la recompra.
+
+
 ## Fuentes
 
 - Datos: [Brazilian E-Commerce Public Dataset by Olist](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce) (Kaggle, licencia CC BY-NC-SA 4.0).
