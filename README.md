@@ -2,6 +2,8 @@
 
 Pipeline automatizado sobre el [dataset público de e-commerce de Olist](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce) (Brasil, 2016-2018): extrae los datos de MySQL con SQL, los valida, los guarda como CSV y los muestra en un dashboard de Streamlit con KPIs, gráficos y filtros.
 
+**[Ver el dashboard en vivo](https://olist-etl-dashboard.streamlit.app)** (Streamlit Community Cloud). Allí no hay MySQL: el dashboard lee los CSV de `output/`, que están en el repo para el despliegue. En local se generan con `python main.py`.
+
 ```
 MySQL (tablas de Olist)
    │  queries/*.sql            una consulta por dataset, con el grano definido
@@ -167,7 +169,7 @@ RE-data-automation/
 │   └── formato.py           números en formato español (1.234,56)
 ├── scripts/
 │   └── cargar_datos.py      carga inicial de los CSV de Kaggle en MySQL
-├── output/                  CSV generados por el ETL (no se suben a git)
+├── output/                  CSV generados por el ETL (en el repo para el despliegue)
 ├── logs/                    detalle de los errores (se crea solo, no se sube a git)
 ├── dashboard/
 │   ├── app.py               dashboard de Streamlit
